@@ -1,0 +1,23 @@
+.container{
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-top: 50px;
+font-family:'poppins',sans-serif;
+background-color: azure;
+height: 100vh;
+}
+.heading{
+    margin-bottom: 20px;
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    gap: 10px;
+    padding:20px ;
+    
+}
+.button:hover{
+    background-color: #45a049;
+}
